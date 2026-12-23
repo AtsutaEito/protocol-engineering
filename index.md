@@ -474,6 +474,14 @@ A system design methodology designed to bridge the structural divide between non
 <span class="pe-tag">ENG / HTML</span>
 </a>
 
+<a href="./history-map.html" class="pe-card">
+<div>
+<h3>1.3. 歴史地図 (history-map)</h3>
+<p>寄り添い工学（アテンションコントロール）の進化史。プロトコルエンジニアリングに至る歴史的系譜を辿る。</p>
+</div>
+<span class="pe-tag">JPN / HTML</span>
+</a>
+
 </div>
 </section>
 
