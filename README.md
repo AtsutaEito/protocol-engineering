@@ -34,7 +34,7 @@ This repository organizes the specifications, ontologies, and technical guides o
 
 ### 📖 Human-Friendly Reference (Jekyll Portal)
 - **Japanese Reference:** [about_ja.md](./about_ja.md) (Live: [about_ja.html](https://atsutaeito.github.io/protocol-engineering/about_ja.html)) - Empirical proof under 1M tokens, 4 competencies, and paradigm-shifting FAQ.
-- **English Reference:** [about_en.md](./about_en.md) (Live: [about_en.html](https://atsutaeito.github.io/protocol-engineering/about_en.html))
+- **English Reference:** [about_en.md](./about_en.md) (Live: [about_en.html](https://atsutaeito.github.io/protocol-engineering/about_en.html)) - 英語の世界総合ガイド。
 - **History Map (歴史地図):** [history-map.md](./history-map.md) (Live: [history-map.html](https://atsutaeito.github.io/protocol-engineering/history-map.html)) - English global comprehensive guide.
 
 ### 🤖 Machine-Friendly Specifications (Raw Data)
